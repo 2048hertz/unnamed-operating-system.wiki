@@ -3,6 +3,7 @@
 # Unnamed Operating System Wiki
 
 Welcome to the official wiki for **Unnamed Operating System** — a no-nonsense, terminal-first GNU/Linux distribution designed to be portable, lean, and powerful. This guide covers all core commands, tools, and system architecture for users and contributors.
+Keep in mind, that this project is maintained by one person meaning the wiki might not be always up-to-date.
 
 ---
 
