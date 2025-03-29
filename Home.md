@@ -125,6 +125,15 @@ wipe ~/Downloads/secrets.zip
 
 ---
 
+### `update` — System Update Manager
+
+The update command checks for new releases of Unnamed Operating System from the official GitHub repository and executes the associated update.sh script (if available).
+
+```update```           # Check for and install updates
+```update --check```   # Verify required dependencies only
+
+---
+
 ## Philosophy
 
 - **Terminal-first** — GUI only when explicitly requested
